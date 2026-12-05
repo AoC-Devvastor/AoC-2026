@@ -69,4 +69,5 @@ with open("input05") as f:
         
     print(o)
     print(t)
+    print(len(t))
     print(sum([sum(q) for q in t]))
